@@ -1492,7 +1492,7 @@
     if (!AppState.adViewed) {
       AppState.adViewed = true;
       addPoints(50);
-      showToast("+50 Bonus Points added for viewing the sponsor ad! 🎉", "success");
+      showToast("+0 Bonus Points added for viewing the sponsor ad! 🎉", "success");
     } else {
       showToast("Ad already viewed this session. Come back tomorrow!", "info");
     }
@@ -1606,7 +1606,27 @@
     if (loginVisible)    handleLogin();
     if (registerVisible) handleRegister();
   });
+  // Import the functions you need from the SDKs you need
+import { initializeApp } from "firebase/app";
+import { getAnalytics } from "firebase/analytics";
+// TODO: Add SDKs for Firebase products that you want to use
+// https://firebase.google.com/docs/web/setup#available-libraries
 
+// Your web app's Firebase configuration
+// For Firebase JS SDK v7.20.0 and later, measurementId is optional
+const firebaseConfig = {
+  apiKey: "AIzaSyDglwTRgE9Uw08TuVYhGOwqnwHJJlN05qs",
+  authDomain: "the-sabr-empire65.firebaseapp.com",
+  projectId: "the-sabr-empire65",
+  storageBucket: "the-sabr-empire65.firebasestorage.app",
+  messagingSenderId: "660616845606",
+  appId: "1:660616845606:web:754873c3a0388372acc9e7",
+  measurementId: "G-JMGE06J752"
+};
+
+// Initialize Firebase
+const app = initializeApp(firebaseConfig);
+const analytics = getAnalytics(app);
 </script>
 </body>
   </html>
